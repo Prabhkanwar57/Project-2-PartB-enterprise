@@ -1,0 +1,102 @@
+[
+  {
+    "orderId": 201,
+    "quantity": 10,
+    "tickerSymbol": "MSFT",
+    "addMoreAsRequired": false,
+    "orderPrice": 420.50,
+    "attribute": "from-export",
+    "feeId": "F001",
+    "orderType_BuyOrSell": "BUY"
+  },
+  {
+    "orderId": 202,
+    "quantity": 5,
+    "tickerSymbol": "GOOGL",
+    "addMoreAsRequired": true,
+    "orderPrice": 135.10,
+    "attribute": "from-export",
+    "feeId": "F002",
+    "orderType_BuyOrSell": "SELL"
+  },
+  {
+    "orderId": 203,
+    "quantity": 15,
+    "tickerSymbol": "AAPL",
+    "addMoreAsRequired": true,
+    "orderPrice": 1335.10,
+    "attribute": "from-export",
+    "feeId": "F002",
+    "orderType_BuyOrSell": "SELL"
+  },
+  {
+    "orderId": 204,
+    "quantity": 20,
+    "tickerSymbol": "TSLA",
+    "addMoreAsRequired": false,
+    "orderPrice": 875.25,
+    "attribute": "from-export",
+    "feeId": "F003",
+    "orderType_BuyOrSell": "BUY"
+  },
+  {
+    "orderId": 205,
+    "quantity": 8,
+    "tickerSymbol": "AMZN",
+    "addMoreAsRequired": true,
+    "orderPrice": 3250.75,
+    "attribute": "from-export",
+    "feeId": "F004",
+    "orderType_BuyOrSell": "SELL"
+  },
+  {
+    "orderId": 206,
+    "quantity": 12,
+    "tickerSymbol": "NFLX",
+    "addMoreAsRequired": false,
+    "orderPrice": 610.40,
+    "attribute": "from-export",
+    "feeId": "F005",
+    "orderType_BuyOrSell": "BUY"
+  },
+  {
+    "orderId": 207,
+    "quantity": 30,
+    "tickerSymbol": "NVDA",
+    "addMoreAsRequired": true,
+    "orderPrice": 125.60,
+    "attribute": "from-export",
+    "feeId": "F006",
+    "orderType_BuyOrSell": "SELL"
+  },
+  {
+    "orderId": 208,
+    "quantity": 18,
+    "tickerSymbol": "META",
+    "addMoreAsRequired": false,
+    "orderPrice": 295.80,
+    "attribute": "from-export",
+    "feeId": "F007",
+    "orderType_BuyOrSell": "BUY"
+  },
+  {
+    "orderId": 209,
+    "quantity": 25,
+    "tickerSymbol": "INTC",
+    "addMoreAsRequired": true,
+    "orderPrice": 42.90,
+    "attribute": "from-export",
+    "feeId": "F008",
+    "orderType_BuyOrSell": "SELL"
+  },
+  {
+    "orderId": 210,
+    "quantity": 6,
+    "tickerSymbol": "BABA",
+    "addMoreAsRequired": false,
+    "orderPrice": 212.35,
+    "attribute": "from-export",
+    "feeId": "F009",
+    "orderType_BuyOrSell": "BUY"
+  }
+]
